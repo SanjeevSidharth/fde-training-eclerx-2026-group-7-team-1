@@ -1,0 +1,105 @@
+{
+  "data_quality": {
+    "rows_in_file": 300,
+    "duplicates_removed": 8,
+    "tickets_used": 292,
+    "missing_step_time": 8,
+    "impossible_step_time": 1,
+    "missing_break_type": 13,
+    "escalated_without_reason": 5,
+    "never_closed": 0,
+    "tickets_with_full_times": 283
+  },
+  "volume": {
+    "days": 60,
+    "mean": 1448,
+    "median": 1436,
+    "low": 1153,
+    "peak": 1950
+  },
+  "effort": {
+    "mean": 24.1,
+    "ci": [
+      22.2,
+      26.2
+    ],
+    "median": 19.5,
+    "p90": 41.5,
+    "steps": {
+      "read_sop": 3.7,
+      "lookups": 8.6,
+      "message": 5.5,
+      "resolve": 6.3
+    },
+    "gathering_pct": 51.0,
+    "message_share_pct": 44.2,
+    "sop_opens_mean": 2.96
+  },
+  "waiting": {
+    "median_desk_hours": 3.1,
+    "median_elapsed_hours": 4.3,
+    "late_median_desk_hours": 24.4,
+    "share_of_desk_time_pct": 93.7
+  },
+  "mix": {
+    "ssi_mismatch": {
+      "tickets": 78,
+      "share_pct": 28.0,
+      "effort_mean": 21.2,
+      "effort_share_pct": 24.0
+    },
+    "missing_allocation": {
+      "tickets": 70,
+      "share_pct": 25.1,
+      "effort_mean": 27.3,
+      "effort_share_pct": 29.1
+    },
+    "price_quantity_mismatch": {
+      "tickets": 47,
+      "share_pct": 16.8,
+      "effort_mean": 24.0,
+      "effort_share_pct": 16.1
+    },
+    "unmatched_confirmation": {
+      "tickets": 30,
+      "share_pct": 10.8,
+      "effort_mean": 21.6,
+      "effort_share_pct": 9.9
+    },
+    "insufficient_securities": {
+      "tickets": 23,
+      "share_pct": 8.2,
+      "effort_mean": 20.4,
+      "effort_share_pct": 7.2
+    },
+    "corporate_action": {
+      "tickets": 31,
+      "share_pct": 11.1,
+      "effort_mean": 28.8,
+      "effort_share_pct": 13.7
+    }
+  },
+  "escalation": {
+    "count": 93,
+    "pct": 31.8,
+    "ci": [
+      26.7,
+      37.3
+    ],
+    "reasons_pct": {
+      "complex_break": 42.0,
+      "sop_uncertainty": 29.5,
+      "compliance_required": 17.0,
+      "high_value": 11.4
+    },
+    "sop_points": 9.4
+  },
+  "late": {
+    "count": 26,
+    "pct": 8.9,
+    "ci": [
+      5.8,
+      12.3
+    ]
+  }
+}

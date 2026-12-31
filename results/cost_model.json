@@ -1,0 +1,149 @@
+{
+  "assumed": {
+    "working_days_per_month": 22,
+    "fixed_usd_per_month": 500,
+    "inr_per_usd": 95,
+    "characters_per_token": 4,
+    "sections_retrieved": 3
+  },
+  "inputs": {
+    "breaks_per_day": 1448,
+    "questions": 2.96,
+    "draft_share": 0.442,
+    "classify_share": 0.12,
+    "section_tokens": 57,
+    "extra_sop_tokens": 106,
+    "fixed": 500,
+    "output_factor": 1.0,
+    "classify_model": "large"
+  },
+  "breaks_per_month": 31856,
+  "steps": {
+    "A": [
+      {
+        "step": "Answer a question from the SOPs",
+        "model": "large",
+        "in": 291,
+        "out": 278,
+        "times": 2.96
+      }
+    ],
+    "B": [
+      {
+        "step": "Classify what rules cannot settle",
+        "model": "large",
+        "in": 123,
+        "out": 4,
+        "times": 0.12
+      },
+      {
+        "step": "Give the SOP step with its source",
+        "model": "large",
+        "in": 361,
+        "out": 197,
+        "times": 1.0
+      },
+      {
+        "step": "Draft the message, when needed",
+        "model": "large",
+        "in": 158,
+        "out": 405,
+        "times": 0.442
+      }
+    ],
+    "C": [
+      {
+        "step": "Agent run, 3 calls",
+        "model": "large",
+        "in": 3953,
+        "out": 867,
+        "times": 1.0
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "model_usd_per_break": 0.0109,
+      "model_usd_per_month": 349,
+      "total_usd_per_month": 849,
+      "total_usd_per_break": 0.027,
+      "total_inr_per_break": 2.5,
+      "million_tokens_in": 27.4,
+      "million_tokens_out": 26.2
+    },
+    "B": {
+      "model_usd_per_break": 0.0051,
+      "model_usd_per_month": 163,
+      "total_usd_per_month": 663,
+      "total_usd_per_break": 0.021,
+      "total_inr_per_break": 2.0,
+      "million_tokens_in": 14.2,
+      "million_tokens_out": 12.0
+    },
+    "C": {
+      "model_usd_per_break": 0.0182,
+      "model_usd_per_month": 581,
+      "total_usd_per_month": 1081,
+      "total_usd_per_break": 0.034,
+      "total_inr_per_break": 3.2,
+      "million_tokens_in": 125.9,
+      "million_tokens_out": 27.6
+    }
+  },
+  "sensitivity": [
+    {
+      "change": "Base case",
+      "A": 849,
+      "B": 663,
+      "C": 1081
+    },
+    {
+      "change": "Analysts ask only 1 question per break",
+      "A": 618,
+      "B": 663,
+      "C": 1081
+    },
+    {
+      "change": "SOP text is 3,000 tokens per call, as the course assumes",
+      "A": 1449,
+      "B": 866,
+      "C": 1486
+    },
+    {
+      "change": "Answers are 50% longer",
+      "A": 993,
+      "B": 729,
+      "C": 1233
+    },
+    {
+      "change": "Every break needs a draft",
+      "A": 849,
+      "B": 749,
+      "C": 1081
+    },
+    {
+      "change": "Model classifies every break, no rules first",
+      "A": 849,
+      "B": 672,
+      "C": 1081
+    },
+    {
+      "change": "Small model does the classifying",
+      "A": 849,
+      "B": 662,
+      "C": 1081
+    },
+    {
+      "change": "Every day is as busy as the peak day",
+      "A": 970,
+      "B": 720,
+      "C": 1282
+    },
+    {
+      "change": "Fixed cost is $1,000, not $500",
+      "A": 1349,
+      "B": 1163,
+      "C": 1581
+    }
+  ]
+}

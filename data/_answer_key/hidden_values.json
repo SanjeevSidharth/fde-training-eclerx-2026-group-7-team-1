@@ -1,0 +1,54 @@
+{
+  "seed": 20261231,
+  "expected": {
+    "effort_mean": 23.8,
+    "escalation_pct": 31.4,
+    "late_pct": 7.6
+  },
+  "breaks_per_day": 1415.5679490661876,
+  "escalation_rate": 0.3016904232012363,
+  "open_after_t2": 0.07615743693288614,
+  "sop_opens_per_ticket": 2.9199343585706106,
+  "message_needed": 0.4240232128010924,
+  "vague_description": 0.25466538422840596,
+  "record_does_not_show_it": 0.16979662161737413,
+  "desk_tag_wrong": 0.05886528178945009,
+  "mix": {
+    "ssi_mismatch": 0.2624920003722942,
+    "missing_allocation": 0.2576999222275261,
+    "price_quantity_mismatch": 0.14047754023047448,
+    "unmatched_confirmation": 0.11289757986521771,
+    "insufficient_securities": 0.1070946092593118,
+    "corporate_action": 0.11933834804517574
+  },
+  "escalation_reasons": {
+    "sop_uncertainty": 0.3475860052722392,
+    "complex_break": 0.3418309074072386,
+    "compliance_required": 0.190538747179213,
+    "high_value": 0.12004434014130928
+  },
+  "effort_minutes": {
+    "read_sop": 3.930818687198192,
+    "lookups": 9.553198864137538,
+    "message": 5.864969145363319,
+    "resolve": 4.9180910014863635
+  },
+  "type_effort_factor": {
+    "ssi_mismatch": 0.791188556724377,
+    "missing_allocation": 1.0214182079247456,
+    "price_quantity_mismatch": 0.9479536830904249,
+    "unmatched_confirmation": 0.8115927867537756,
+    "insufficient_securities": 0.8270341055438627,
+    "corporate_action": 0.917331740176296
+  },
+  "type_escalation_factor": {
+    "ssi_mismatch": 1.271758024483459,
+    "missing_allocation": 1.0376500735585212,
+    "price_quantity_mismatch": 0.8746357241794117,
+    "unmatched_confirmation": 0.8178587632620478,
+    "insufficient_securities": 0.736100841877607,
+    "corporate_action": 1.207324709144425
+  },
+  "month_end_uplift": 1.3112304904541472,
+  "median_wait_hours": 3.2584581986428436
+}

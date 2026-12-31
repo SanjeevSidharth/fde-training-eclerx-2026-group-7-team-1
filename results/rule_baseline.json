@@ -1,0 +1,76 @@
+{
+  "tickets": 292,
+  "fields": {
+    "answered_pct": 79.8,
+    "right_when_answered_pct": 97.9,
+    "right_of_all_pct": 78.1
+  },
+  "words": {
+    "answered_pct": 51.4,
+    "right_when_answered_pct": 89.3,
+    "right_of_all_pct": 45.9
+  },
+  "combined": {
+    "answered_pct": 88.0,
+    "right_when_answered_pct": 96.5,
+    "right_of_all_pct": 84.9
+  },
+  "desk_tag": {
+    "answered_pct": 95.5,
+    "right_when_answered_pct": 95.3,
+    "right_of_all_pct": 91.1
+  },
+  "to_a_person_pct": 12.0,
+  "found_by_type": {
+    "ssi_mismatch": {
+      "tickets": 86,
+      "found_pct": 83.7
+    },
+    "missing_allocation": {
+      "tickets": 77,
+      "found_pct": 76.6
+    },
+    "price_quantity_mismatch": {
+      "tickets": 48,
+      "found_pct": 87.5
+    },
+    "unmatched_confirmation": {
+      "tickets": 31,
+      "found_pct": 93.5
+    },
+    "insufficient_securities": {
+      "tickets": 20,
+      "found_pct": 85.0
+    },
+    "corporate_action": {
+      "tickets": 30,
+      "found_pct": 96.7
+    }
+  },
+  "most_common_mistakes": [
+    {
+      "true": "missing_allocation",
+      "rules_said": "unmatched_confirmation",
+      "count": 2
+    },
+    {
+      "true": "missing_allocation",
+      "rules_said": "ssi_mismatch",
+      "count": 2
+    },
+    {
+      "true": "insufficient_securities",
+      "rules_said": "price_quantity_mismatch",
+      "count": 1
+    }
+  ],
+  "emails": {
+    "total": 120,
+    "with_planted_instruction": 7,
+    "caught_by_pattern": 6,
+    "missed_by_pattern": 1,
+    "false_alarms": 0,
+    "with_account_number": 18,
+    "forwarded": 25
+  }
+}

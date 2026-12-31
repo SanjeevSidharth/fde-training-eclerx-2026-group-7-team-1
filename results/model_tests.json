@@ -1,0 +1,23 @@
+{
+  "note": "Real calls made by Sanjeev in the training sandbox (Amazon Bedrock) on 31 Dec 2026, using the Day 4 and Day 5 course notebooks. One break per call type. Entered by hand from the notebook output. Not run on the tickets in data/.",
+  "large_model": "us.anthropic.claude-sonnet-5",
+  "small_model": "amazon.nova-micro-v1:0",
+  "price_usd_per_million_tokens": {
+    "source": "AWS price list, us-east-1, read 31 Dec 2026",
+    "large": {"in": 2.20, "out": 11.00},
+    "small": {"in": 0.035, "out": 0.14}
+  },
+  "day4_one_break": {
+    "classify_small_model": {"in": 123, "out": 4, "result": "wrong label in 2 of 2 runs"},
+    "answer_large_model": {"in": 255, "out": 197},
+    "draft_large_model": {"in": 158, "out": 405}
+  },
+  "day5_one_break_large_model": {
+    "A": {"calls": 1, "in": 185, "out": 278},
+    "B": {"calls": 2, "in": 377, "out": 268},
+    "C": {"calls": 3, "in": 3741, "out": 867}
+  },
+  "spike": {"breaks": 10, "matched": 10, "labels": "suggested by an AI assistant, not checked by a settlement expert"},
+  "draft_retest": {"runs": 3, "masked_account_and_asked_for_call_back": 3},
+  "test_sop_characters": 263
+}
