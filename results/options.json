@@ -1,0 +1,147 @@
+{
+  "weights": {
+    "fit": 30,
+    "cost": 15,
+    "feasibility": 20,
+    "adoption": 15,
+    "security": 20
+  },
+  "scores": {
+    "A": {
+      "fit": 1,
+      "cost": 5,
+      "feasibility": 5,
+      "adoption": 3,
+      "security": 5
+    },
+    "B": {
+      "fit": 3,
+      "cost": 3,
+      "feasibility": 4,
+      "adoption": 4,
+      "security": 4
+    },
+    "C": {
+      "fit": 4,
+      "cost": 1,
+      "feasibility": 3,
+      "adoption": 3,
+      "security": 2
+    }
+  },
+  "evidence": {
+    "A": {
+      "fit": "Saves 4.5% of effort in our model (1.1 minutes per break).",
+      "cost": "First-year cost ₹7.9 million, build cost assumed.",
+      "feasibility": "One managed service. No link to other systems. It ran in one course test.",
+      "adoption": "Ops lead asked for cited SOP sections. But analysts must stop and ask, 2.96 times per break.",
+      "security": "Reads SOPs only. Sends nothing, writes nothing, needs no account numbers."
+    },
+    "B": {
+      "fit": "Saves 29.5% of effort in our model (7.1 minutes per break).",
+      "cost": "First-year cost ₹14.6 million, build cost assumed.",
+      "feasibility": "Rules already run in this repo and find the right type for 84.9% of breaks. Approval step not built.",
+      "adoption": "Matches the ops lead's words: people decide, the tool gathers. Every draft is read by a person.",
+      "security": "Fixed path, so no free choice of tools. Draft test masked accounts 3 of 3 times. Approval gate not built."
+    },
+    "C": {
+      "fit": "Saves 37.1% of effort in our model (8.9 minutes per break).",
+      "cost": "First-year cost ₹21.9 million, build cost assumed.",
+      "feasibility": "GUESS: finished one break in 3 calls with mock tools. Agent hosting not tried. More paths to test.",
+      "adoption": "GUESS: helps with odd breaks, but steps differ each time, so it is harder to explain to an auditor.",
+      "security": "Chooses its own tools and reads outside text. Our pattern check missed 1 of 7 planted instructions."
+    }
+  },
+  "totals": {
+    "A": 3.5,
+    "B": 3.55,
+    "C": 2.8
+  },
+  "leader": "B",
+  "gap": 0.05,
+  "sensitivity": [
+    {
+      "weights": "Chosen weights",
+      "values": [
+        30,
+        15,
+        20,
+        15,
+        20
+      ],
+      "A": 3.5,
+      "B": 3.55,
+      "C": 2.8,
+      "leader": "B",
+      "gap": 0.05
+    },
+    {
+      "weights": "Fit matters most",
+      "values": [
+        45,
+        10,
+        15,
+        15,
+        15
+      ],
+      "A": 2.9,
+      "B": 3.45,
+      "C": 3.1,
+      "leader": "B",
+      "gap": 0.35
+    },
+    {
+      "weights": "Cost matters most",
+      "values": [
+        15,
+        40,
+        15,
+        15,
+        15
+      ],
+      "A": 4.1,
+      "B": 3.45,
+      "C": 2.2,
+      "leader": "A",
+      "gap": 0.65
+    },
+    {
+      "weights": "Security matters most",
+      "values": [
+        15,
+        10,
+        15,
+        15,
+        45
+      ],
+      "A": 4.1,
+      "B": 3.75,
+      "C": 2.5,
+      "leader": "A",
+      "gap": 0.35
+    },
+    {
+      "weights": "All equal",
+      "values": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "A": 3.8,
+      "B": 3.6,
+      "C": 2.6,
+      "leader": "A",
+      "gap": 0.2
+    }
+  ],
+  "random_weights_win_pct": {
+    "A": 42,
+    "B": 58,
+    "C": 0
+  },
+  "leader_if_B_fit_drops_one": "A",
+  "B_minimum_saved_pct": 20,
+  "B_minimum_saved_minutes": 4.8
+}

@@ -1,0 +1,162 @@
+{
+  "assumed": {
+    "inr_per_minute": 20,
+    "working_days_per_year": 264,
+    "build_inr_million": {
+      "A": 6,
+      "B": 12,
+      "C": 18
+    },
+    "support_share_of_build": 0.15,
+    "minutes_lost_on_wrong_answer": 3.0,
+    "cut": {
+      "A": {
+        "read_sop": 0.5,
+        "lookups": 0.0,
+        "message": 0.0,
+        "resolve": 0.0
+      },
+      "B": {
+        "read_sop": 0.6,
+        "lookups": 0.7,
+        "message": 0.5,
+        "resolve": 0.0
+      },
+      "C": {
+        "read_sop": 0.7,
+        "lookups": 0.8,
+        "message": 0.5,
+        "resolve": 0.15
+      }
+    },
+    "review_minutes": {
+      "A": 0.5,
+      "B": 2.5,
+      "C": 3.5
+    },
+    "share_of_breaks_A_is_used_on": 0.8
+  },
+  "options": {
+    "A": {
+      "coverage_pct": 80.0,
+      "saved_minutes": 1.1,
+      "saved_pct": 4.5,
+      "minutes_after": 23.0,
+      "minutes_after_low": 23.5,
+      "minutes_after_high": 22.6,
+      "benefit_inr_m": 8.3,
+      "run_inr_m": 1.9,
+      "net_inr_m": 6.4,
+      "payback_months": 11.3,
+      "first_year_cost_inr_m": 7.9
+    },
+    "B": {
+      "coverage_pct": 84.9,
+      "saved_minutes": 7.1,
+      "saved_pct": 29.5,
+      "minutes_after": 17.0,
+      "minutes_after_low": 19.8,
+      "minutes_after_high": 14.2,
+      "benefit_inr_m": 54.4,
+      "run_inr_m": 2.6,
+      "net_inr_m": 51.8,
+      "payback_months": 2.8,
+      "first_year_cost_inr_m": 14.6
+    },
+    "C": {
+      "coverage_pct": 92.5,
+      "saved_minutes": 8.9,
+      "saved_pct": 37.1,
+      "minutes_after": 15.2,
+      "minutes_after_low": 18.8,
+      "minutes_after_high": 11.8,
+      "benefit_inr_m": 68.3,
+      "run_inr_m": 3.9,
+      "net_inr_m": 64.4,
+      "payback_months": 3.4,
+      "first_year_cost_inr_m": 21.9
+    }
+  },
+  "sensitivity_B": [
+    {
+      "change": "Base case",
+      "net_inr_m": 51.8,
+      "payback_months": 2.8
+    },
+    {
+      "change": "Steps shrink 30% less than assumed",
+      "net_inr_m": 30.4,
+      "payback_months": 4.7
+    },
+    {
+      "change": "Review takes 5 minutes, not 2.5",
+      "net_inr_m": 35.6,
+      "payback_months": 4.0
+    },
+    {
+      "change": "Rules get only 60% of breaks right",
+      "net_inr_m": 35.7,
+      "payback_months": 4.0
+    },
+    {
+      "change": "Analyst minute costs ₹10, not ₹20",
+      "net_inr_m": 24.6,
+      "payback_months": 5.8
+    },
+    {
+      "change": "Only 30% of freed time is put to use",
+      "net_inr_m": 13.8,
+      "payback_months": 10.5
+    },
+    {
+      "change": "Build costs ₹24M, not ₹12M",
+      "net_inr_m": 50.0,
+      "payback_months": 5.8
+    },
+    {
+      "change": "Client's own 1,200 breaks a day",
+      "net_inr_m": 42.5,
+      "payback_months": 3.4
+    }
+  ],
+  "break_even_review_minutes": 10.9,
+  "pilot": {
+    "types": [
+      "missing_allocation",
+      "ssi_mismatch"
+    ],
+    "share_pct": 53.1,
+    "effort_share_pct": 53.1,
+    "types_found_pct": 80.3,
+    "breaks_per_day": 769,
+    "saved_minutes_per_break": 6.7,
+    "hours_per_day": 86
+  },
+  "hours_per_day_B": 172,
+  "targets": {
+    "minutes": {
+      "baseline": 24.1,
+      "floor": 19.8,
+      "target": 17.0,
+      "stretch": 14.2
+    },
+    "cost_inr": {
+      "baseline": 482,
+      "floor": 398,
+      "target": 342,
+      "stretch": 286
+    },
+    "escalation_pct": {
+      "baseline": 31.8,
+      "floor": 29.4,
+      "target": 27.1,
+      "stretch": 24.8
+    },
+    "late_pct": {
+      "baseline": 8.9,
+      "floor": 8.9,
+      "target": 6.7,
+      "stretch": 4.5
+    }
+  }
+}

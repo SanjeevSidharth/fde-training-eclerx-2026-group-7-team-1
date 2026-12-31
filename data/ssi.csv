@@ -1,0 +1,151 @@
+counterparty_id,counterparty_name,market,custodian,bic,account,last_verified,classification
+CP-001,Marlow Markets (fictional),DE,TEST-CUSTODIAN-02,TESTDE53,000-TEST-364441,2026-05-04,confidential
+CP-002,Marlow Brokers (fictional),IN,TEST-CUSTODIAN-05,TESTIN60,000-TEST-408827,2025-03-07,confidential
+CP-003,Kestrel Custody (fictional),DE,TEST-CUSTODIAN-12,TESTDE25,000-TEST-864290,2026-03-12,confidential
+CP-004,Kestrel Securities (fictional),SG,TEST-CUSTODIAN-07,TESTSG20,000-TEST-865446,2025-07-13,confidential
+CP-005,Larkhill Asset Management (fictional),US,TEST-CUSTODIAN-12,TESTUS31,000-TEST-642679,2026-02-24,confidential
+CP-006,Marlow Custody (fictional),US,TEST-CUSTODIAN-07,TESTUS49,000-TEST-227446,2024-10-17,confidential
+CP-007,Cedar Capital (fictional),GB,TEST-CUSTODIAN-03,TESTGB58,000-TEST-656385,2026-12-03,confidential
+CP-008,Larkhill Capital (fictional),GB,TEST-CUSTODIAN-08,TESTGB70,000-TEST-760183,2025-10-22,confidential
+CP-009,Marlow Partners (fictional),DE,TEST-CUSTODIAN-05,TESTDE44,000-TEST-398000,2025-07-30,confidential
+CP-010,Cedar Global (fictional),GB,TEST-CUSTODIAN-01,TESTGB57,000-TEST-232022,2025-02-14,confidential
+CP-011,Harbour Funds (fictional),GB,TEST-CUSTODIAN-07,TESTGB74,000-TEST-659766,2025-11-24,confidential
+CP-012,Juniper Global (fictional),GB,TEST-CUSTODIAN-06,TESTGB21,000-TEST-503149,2025-11-03,confidential
+CP-013,Garnet Advisers (fictional),IN,TEST-CUSTODIAN-12,TESTIN44,000-TEST-113083,2026-09-13,confidential
+CP-014,Dover Capital (fictional),GB,TEST-CUSTODIAN-05,TESTGB15,000-TEST-586112,2025-10-07,confidential
+CP-015,Harbour Trust (fictional),GB,TEST-CUSTODIAN-11,TESTGB47,000-TEST-991623,2025-03-03,confidential
+CP-016,Garnet Global (fictional),SG,TEST-CUSTODIAN-01,TESTSG61,000-TEST-543608,2024-08-28,confidential
+CP-017,Birch Custody (fictional),SG,TEST-CUSTODIAN-06,TESTSG37,000-TEST-554156,2026-03-17,confidential
+CP-018,Dover Markets (fictional),US,TEST-CUSTODIAN-06,TESTUS77,000-TEST-466507,2026-04-06,confidential
+CP-019,Garnet Trust (fictional),GB,TEST-CUSTODIAN-12,TESTGB75,000-TEST-630374,2025-12-19,confidential
+CP-020,Marlow Capital (fictional),IN,TEST-CUSTODIAN-02,TESTIN56,000-TEST-485025,2026-04-07,confidential
+CP-021,Kestrel Global (fictional),GB,TEST-CUSTODIAN-04,TESTGB54,000-TEST-508061,2026-05-07,confidential
+CP-022,Marlow Securities (fictional),DE,TEST-CUSTODIAN-02,TESTDE78,000-TEST-450934,2026-07-08,confidential
+CP-023,Larkhill Partners (fictional),DE,TEST-CUSTODIAN-12,TESTDE35,000-TEST-339431,2026-10-31,confidential
+CP-024,Alder Custody (fictional),GB,TEST-CUSTODIAN-03,TESTGB16,000-TEST-683514,2026-07-03,confidential
+CP-025,Cedar Custody (fictional),SG,TEST-CUSTODIAN-06,TESTSG50,000-TEST-858399,2025-01-31,confidential
+CP-026,Dover Advisers (fictional),US,TEST-CUSTODIAN-03,TESTUS20,000-TEST-476140,2025-03-21,confidential
+CP-027,Juniper Custody (fictional),DE,TEST-CUSTODIAN-06,TESTDE35,000-TEST-467055,2026-04-24,confidential
+CP-028,Kestrel Brokers (fictional),DE,TEST-CUSTODIAN-02,TESTDE77,000-TEST-443638,2026-09-22,confidential
+CP-029,Fenwick Markets (fictional),US,TEST-CUSTODIAN-12,TESTUS14,000-TEST-768223,2025-11-18,confidential
+CP-030,Juniper Partners (fictional),IN,TEST-CUSTODIAN-10,TESTIN83,000-TEST-351358,2025-02-22,confidential
+CP-031,Kestrel Asset Management (fictional),IN,TEST-CUSTODIAN-06,TESTIN16,000-TEST-935062,2024-09-17,confidential
+CP-032,Fenwick Capital (fictional),US,TEST-CUSTODIAN-11,TESTUS98,000-TEST-972827,2026-07-08,confidential
+CP-033,Juniper Funds (fictional),US,TEST-CUSTODIAN-10,TESTUS36,000-TEST-719040,2026-01-18,confidential
+CP-034,Harbour Markets (fictional),US,TEST-CUSTODIAN-03,TESTUS18,000-TEST-681954,2025-06-13,confidential
+CP-035,Marlow Advisers (fictional),DE,TEST-CUSTODIAN-06,TESTDE14,000-TEST-304116,2025-07-10,confidential
+CP-036,Kestrel Advisers (fictional),GB,TEST-CUSTODIAN-05,TESTGB53,000-TEST-769301,2025-07-19,confidential
+CP-037,Elmswood Securities (fictional),SG,TEST-CUSTODIAN-05,TESTSG33,000-TEST-500514,2026-02-07,confidential
+CP-038,Harbour Global (fictional),GB,TEST-CUSTODIAN-02,TESTGB47,000-TEST-983249,2024-11-05,confidential
+CP-039,Larkhill Advisers (fictional),SG,TEST-CUSTODIAN-08,TESTSG87,000-TEST-746544,2026-01-03,confidential
+CP-040,Dover Global (fictional),GB,TEST-CUSTODIAN-01,TESTGB29,000-TEST-102671,2026-03-08,confidential
+CP-041,Elmswood Funds (fictional),DE,TEST-CUSTODIAN-05,TESTDE96,000-TEST-329467,2024-11-22,confidential
+CP-042,Garnet Capital (fictional),IN,TEST-CUSTODIAN-09,TESTIN84,000-TEST-996485,2024-10-12,confidential
+CP-043,Harbour Capital (fictional),DE,TEST-CUSTODIAN-07,TESTDE17,000-TEST-780970,2025-07-02,confidential
+CP-044,Dover Trust (fictional),GB,TEST-CUSTODIAN-09,TESTGB42,000-TEST-920574,2025-01-22,confidential
+CP-045,Garnet Brokers (fictional),US,TEST-CUSTODIAN-10,TESTUS50,000-TEST-325383,2025-08-31,confidential
+CP-046,Fenwick Asset Management (fictional),GB,TEST-CUSTODIAN-08,TESTGB61,000-TEST-433477,2025-06-21,confidential
+CP-047,Ironbridge Advisers (fictional),DE,TEST-CUSTODIAN-10,TESTDE91,000-TEST-301608,2026-03-10,confidential
+CP-048,Marlow Funds (fictional),DE,TEST-CUSTODIAN-04,TESTDE62,000-TEST-675473,2026-09-27,confidential
+CP-049,Juniper Asset Management (fictional),GB,TEST-CUSTODIAN-04,TESTGB41,000-TEST-685993,2026-02-14,confidential
+CP-050,Garnet Asset Management (fictional),SG,TEST-CUSTODIAN-11,TESTSG81,000-TEST-916193,2026-08-26,confidential
+CP-051,Alder Trust (fictional),DE,TEST-CUSTODIAN-12,TESTDE76,000-TEST-897244,2025-08-11,confidential
+CP-052,Larkhill Funds (fictional),US,TEST-CUSTODIAN-01,TESTUS58,000-TEST-723886,2024-11-09,confidential
+CP-053,Kestrel Partners (fictional),IN,TEST-CUSTODIAN-12,TESTIN84,000-TEST-952485,2026-10-31,confidential
+CP-054,Juniper Securities (fictional),IN,TEST-CUSTODIAN-11,TESTIN57,000-TEST-615689,2026-09-15,confidential
+CP-055,Fenwick Brokers (fictional),IN,TEST-CUSTODIAN-01,TESTIN84,000-TEST-551856,2025-07-21,confidential
+CP-056,Marlow Asset Management (fictional),SG,TEST-CUSTODIAN-06,TESTSG81,000-TEST-743458,2026-04-17,confidential
+CP-057,Juniper Trust (fictional),US,TEST-CUSTODIAN-03,TESTUS45,000-TEST-630621,2024-11-19,confidential
+CP-058,Elmswood Advisers (fictional),US,TEST-CUSTODIAN-10,TESTUS96,000-TEST-356257,2024-11-12,confidential
+CP-059,Kestrel Trust (fictional),SG,TEST-CUSTODIAN-01,TESTSG17,000-TEST-142327,2026-08-05,confidential
+CP-060,Ironbridge Trust (fictional),DE,TEST-CUSTODIAN-03,TESTDE91,000-TEST-531010,2025-05-08,confidential
+CP-061,Elmswood Global (fictional),GB,TEST-CUSTODIAN-02,TESTGB34,000-TEST-744885,2026-07-14,confidential
+CP-062,Larkhill Markets (fictional),GB,TEST-CUSTODIAN-11,TESTGB28,000-TEST-721396,2026-12-14,confidential
+CP-063,Ironbridge Markets (fictional),IN,TEST-CUSTODIAN-09,TESTIN54,000-TEST-580513,2026-04-27,confidential
+CP-064,Cedar Securities (fictional),SG,TEST-CUSTODIAN-01,TESTSG98,000-TEST-943206,2026-11-15,confidential
+CP-065,Kestrel Funds (fictional),IN,TEST-CUSTODIAN-03,TESTIN13,000-TEST-428329,2025-06-05,confidential
+CP-066,Garnet Securities (fictional),DE,TEST-CUSTODIAN-05,TESTDE35,000-TEST-269631,2026-09-16,confidential
+CP-067,Harbour Asset Management (fictional),GB,TEST-CUSTODIAN-03,TESTGB38,000-TEST-206119,2026-12-11,confidential
+CP-068,Cedar Funds (fictional),US,TEST-CUSTODIAN-12,TESTUS77,000-TEST-138648,2025-05-21,confidential
+CP-069,Ironbridge Funds (fictional),US,TEST-CUSTODIAN-03,TESTUS86,000-TEST-962585,2026-10-13,confidential
+CP-070,Birch Partners (fictional),US,TEST-CUSTODIAN-11,TESTUS25,000-TEST-205416,2026-09-16,confidential
+CP-071,Juniper Markets (fictional),SG,TEST-CUSTODIAN-10,TESTSG74,000-TEST-737545,2026-10-23,confidential
+CP-072,Alder Funds (fictional),SG,TEST-CUSTODIAN-05,TESTSG73,000-TEST-988501,2025-05-24,confidential
+CP-073,Birch Asset Management (fictional),IN,TEST-CUSTODIAN-09,TESTIN39,000-TEST-351950,2024-08-22,confidential
+CP-074,Juniper Capital (fictional),GB,TEST-CUSTODIAN-06,TESTGB54,000-TEST-414813,2024-08-14,confidential
+CP-075,Dover Custody (fictional),SG,TEST-CUSTODIAN-08,TESTSG82,000-TEST-609000,2026-02-14,confidential
+CP-076,Fenwick Trust (fictional),GB,TEST-CUSTODIAN-07,TESTGB68,000-TEST-318813,2025-01-28,confidential
+CP-077,Ironbridge Custody (fictional),SG,TEST-CUSTODIAN-09,TESTSG81,000-TEST-421561,2025-12-05,confidential
+CP-078,Garnet Custody (fictional),GB,TEST-CUSTODIAN-04,TESTGB12,000-TEST-478350,2026-02-12,confidential
+CP-079,Kestrel Capital (fictional),DE,TEST-CUSTODIAN-04,TESTDE31,000-TEST-177440,2026-05-09,confidential
+CP-080,Dover Securities (fictional),DE,TEST-CUSTODIAN-07,TESTDE28,000-TEST-244023,2026-08-26,confidential
+CP-081,Fenwick Custody (fictional),GB,TEST-CUSTODIAN-11,TESTGB91,000-TEST-798833,2024-07-31,confidential
+CP-082,Garnet Partners (fictional),SG,TEST-CUSTODIAN-10,TESTSG69,000-TEST-212627,2026-06-15,confidential
+CP-083,Ironbridge Securities (fictional),IN,TEST-CUSTODIAN-09,TESTIN50,000-TEST-977862,2025-07-20,confidential
+CP-084,Ironbridge Partners (fictional),GB,TEST-CUSTODIAN-09,TESTGB61,000-TEST-414293,2026-04-25,confidential
+CP-085,Alder Advisers (fictional),US,TEST-CUSTODIAN-01,TESTUS69,000-TEST-520409,2026-05-16,confidential
+CP-086,Harbour Custody (fictional),IN,TEST-CUSTODIAN-07,TESTIN43,000-TEST-486855,2025-01-10,confidential
+CP-087,Juniper Advisers (fictional),SG,TEST-CUSTODIAN-03,TESTSG17,000-TEST-158987,2026-07-15,confidential
+CP-088,Alder Global (fictional),US,TEST-CUSTODIAN-01,TESTUS97,000-TEST-975195,2025-03-02,confidential
+CP-089,Alder Markets (fictional),GB,TEST-CUSTODIAN-10,TESTGB59,000-TEST-383965,2026-05-19,confidential
+CP-090,Larkhill Securities (fictional),GB,TEST-CUSTODIAN-03,TESTGB84,000-TEST-568185,2025-12-31,confidential
+CP-091,Cedar Brokers (fictional),IN,TEST-CUSTODIAN-04,TESTIN79,000-TEST-890333,2025-10-13,confidential
+CP-092,Ironbridge Brokers (fictional),SG,TEST-CUSTODIAN-07,TESTSG53,000-TEST-488926,2025-12-26,confidential
+CP-093,Larkhill Brokers (fictional),US,TEST-CUSTODIAN-03,TESTUS39,000-TEST-268325,2026-06-08,confidential
+CP-094,Birch Capital (fictional),DE,TEST-CUSTODIAN-11,TESTDE75,000-TEST-860843,2024-08-07,confidential
+CP-095,Kestrel Markets (fictional),IN,TEST-CUSTODIAN-01,TESTIN33,000-TEST-604180,2026-10-20,confidential
+CP-096,Fenwick Funds (fictional),US,TEST-CUSTODIAN-12,TESTUS70,000-TEST-602347,2025-03-19,confidential
+CP-097,Larkhill Custody (fictional),IN,TEST-CUSTODIAN-08,TESTIN19,000-TEST-379480,2025-07-06,confidential
+CP-098,Marlow Global (fictional),GB,TEST-CUSTODIAN-02,TESTGB61,000-TEST-893091,2024-12-01,confidential
+CP-099,Elmswood Brokers (fictional),US,TEST-CUSTODIAN-09,TESTUS13,000-TEST-456060,2025-07-13,confidential
+CP-100,Fenwick Partners (fictional),GB,TEST-CUSTODIAN-06,TESTGB99,000-TEST-679038,2025-05-02,confidential
+CP-101,Larkhill Trust (fictional),IN,TEST-CUSTODIAN-01,TESTIN27,000-TEST-136379,2025-06-29,confidential
+CP-102,Elmswood Asset Management (fictional),US,TEST-CUSTODIAN-03,TESTUS91,000-TEST-491932,2025-09-11,confidential
+CP-103,Fenwick Securities (fictional),GB,TEST-CUSTODIAN-12,TESTGB79,000-TEST-903179,2025-06-07,confidential
+CP-104,Dover Partners (fictional),SG,TEST-CUSTODIAN-05,TESTSG21,000-TEST-980492,2025-08-26,confidential
+CP-105,Marlow Trust (fictional),DE,TEST-CUSTODIAN-02,TESTDE64,000-TEST-570989,2025-09-17,confidential
+CP-106,Cedar Markets (fictional),SG,TEST-CUSTODIAN-12,TESTSG36,000-TEST-305903,2024-07-15,confidential
+CP-107,Birch Funds (fictional),GB,TEST-CUSTODIAN-02,TESTGB10,000-TEST-804416,2025-11-03,confidential
+CP-108,Elmswood Trust (fictional),US,TEST-CUSTODIAN-12,TESTUS64,000-TEST-453623,2024-11-25,confidential
+CP-109,Harbour Brokers (fictional),GB,TEST-CUSTODIAN-01,TESTGB81,000-TEST-696490,2025-04-20,confidential
+CP-110,Ironbridge Asset Management (fictional),US,TEST-CUSTODIAN-09,TESTUS54,000-TEST-802793,2026-06-08,confidential
+CP-111,Juniper Brokers (fictional),IN,TEST-CUSTODIAN-12,TESTIN27,000-TEST-698196,2026-06-09,confidential
+CP-112,Harbour Advisers (fictional),GB,TEST-CUSTODIAN-05,TESTGB82,000-TEST-655297,2026-06-26,confidential
+CP-113,Cedar Asset Management (fictional),DE,TEST-CUSTODIAN-01,TESTDE94,000-TEST-695709,2024-08-21,confidential
+CP-114,Dover Funds (fictional),GB,TEST-CUSTODIAN-08,TESTGB17,000-TEST-907211,2025-03-27,confidential
+CP-115,Garnet Funds (fictional),DE,TEST-CUSTODIAN-08,TESTDE50,000-TEST-503266,2026-06-12,confidential
+CP-116,Fenwick Global (fictional),DE,TEST-CUSTODIAN-11,TESTDE71,000-TEST-549137,2025-10-06,confidential
+CP-117,Cedar Partners (fictional),DE,TEST-CUSTODIAN-04,TESTDE55,000-TEST-115641,2025-11-12,confidential
+CP-118,Alder Partners (fictional),DE,TEST-CUSTODIAN-07,TESTDE18,000-TEST-790702,2025-08-04,confidential
+CP-119,Birch Securities (fictional),GB,TEST-CUSTODIAN-04,TESTGB15,000-TEST-933138,2025-06-25,confidential
+CP-120,Elmswood Capital (fictional),IN,TEST-CUSTODIAN-09,TESTIN79,000-TEST-610515,2024-12-22,confidential
+CP-121,Alder Asset Management (fictional),SG,TEST-CUSTODIAN-03,TESTSG55,000-TEST-556056,2025-05-07,confidential
+CP-122,Birch Advisers (fictional),DE,TEST-CUSTODIAN-12,TESTDE83,000-TEST-169683,2025-06-01,confidential
+CP-123,Elmswood Partners (fictional),DE,TEST-CUSTODIAN-03,TESTDE87,000-TEST-174392,2025-12-14,confidential
+CP-124,Birch Global (fictional),SG,TEST-CUSTODIAN-10,TESTSG27,000-TEST-580741,2025-05-22,confidential
+CP-125,Ironbridge Global (fictional),IN,TEST-CUSTODIAN-09,TESTIN39,000-TEST-477587,2026-10-04,confidential
+CP-126,Fenwick Advisers (fictional),GB,TEST-CUSTODIAN-01,TESTGB18,000-TEST-408822,2026-05-11,confidential
+CP-127,Garnet Markets (fictional),US,TEST-CUSTODIAN-08,TESTUS57,000-TEST-287494,2025-12-27,confidential
+CP-128,Dover Brokers (fictional),GB,TEST-CUSTODIAN-07,TESTGB48,000-TEST-986052,2025-10-24,confidential
+CP-129,Cedar Trust (fictional),US,TEST-CUSTODIAN-08,TESTUS32,000-TEST-133062,2026-12-11,confidential
+CP-130,Elmswood Custody (fictional),GB,TEST-CUSTODIAN-12,TESTGB46,000-TEST-370986,2025-01-06,confidential
+CP-131,Birch Trust (fictional),DE,TEST-CUSTODIAN-06,TESTDE23,000-TEST-407698,2024-08-04,confidential
+CP-132,Cedar Advisers (fictional),GB,TEST-CUSTODIAN-05,TESTGB77,000-TEST-300172,2025-01-20,confidential
+CP-133,Harbour Securities (fictional),US,TEST-CUSTODIAN-05,TESTUS66,000-TEST-452234,2024-12-09,confidential
+CP-134,Dover Asset Management (fictional),DE,TEST-CUSTODIAN-05,TESTDE68,000-TEST-908855,2026-07-26,confidential
+CP-135,Larkhill Global (fictional),US,TEST-CUSTODIAN-01,TESTUS75,000-TEST-557305,2025-10-12,confidential
+CP-136,Birch Brokers (fictional),GB,TEST-CUSTODIAN-03,TESTGB11,000-TEST-575757,2025-12-06,confidential
+CP-137,Birch Markets (fictional),GB,TEST-CUSTODIAN-08,TESTGB35,000-TEST-439301,2025-12-08,confidential
+CP-138,Ironbridge Capital (fictional),SG,TEST-CUSTODIAN-09,TESTSG27,000-TEST-853065,2026-09-22,confidential
+CP-139,Harbour Partners (fictional),IN,TEST-CUSTODIAN-06,TESTIN39,000-TEST-703064,2026-10-15,confidential
+CP-140,Elmswood Markets (fictional),DE,TEST-CUSTODIAN-08,TESTDE34,000-TEST-756081,2024-10-30,confidential
+CP-141,Alder Brokers (fictional),US,TEST-CUSTODIAN-09,TESTUS40,000-TEST-748036,2025-08-28,confidential
+CP-142,Alder Securities (fictional),IN,TEST-CUSTODIAN-09,TESTIN65,000-TEST-707677,2025-02-18,confidential
+CP-143,Alder Capital (fictional),SG,TEST-CUSTODIAN-10,TESTSG65,000-TEST-897752,2026-09-22,confidential
+CP-144,Alder Holdings (fictional),US,TEST-CUSTODIAN-05,TESTUS68,000-TEST-297510,2025-06-25,confidential
+CP-145,Birch Holdings (fictional),DE,TEST-CUSTODIAN-03,TESTDE45,000-TEST-927563,2025-12-27,confidential
+CP-146,Cedar Holdings (fictional),US,TEST-CUSTODIAN-06,TESTUS82,000-TEST-133529,2025-07-05,confidential
+CP-147,Dover Holdings (fictional),DE,TEST-CUSTODIAN-01,TESTDE88,000-TEST-323579,2025-03-20,confidential
+CP-148,Elmswood Holdings (fictional),DE,TEST-CUSTODIAN-05,TESTDE28,000-TEST-875734,2024-08-08,confidential
+CP-149,Fenwick Holdings (fictional),SG,TEST-CUSTODIAN-05,TESTSG28,000-TEST-554822,2024-08-06,confidential
+CP-150,Garnet Holdings (fictional),US,TEST-CUSTODIAN-02,TESTUS92,000-TEST-187559,2025-08-18,confidential

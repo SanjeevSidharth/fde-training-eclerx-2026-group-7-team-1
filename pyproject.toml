@@ -1,0 +1,28 @@
+[project]
+name = "settlement-desk-copilot"
+version = "0.1.0"
+description = "FDE training project: Settlement Desk Copilot, Sprint 1 (synthetic data only)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+bedrock = ["boto3>=1.35"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts", "src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]  # ruff format handles line length; long text stays readable
