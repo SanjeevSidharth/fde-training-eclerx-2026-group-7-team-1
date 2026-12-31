@@ -1,0 +1,22 @@
+[
+  {
+    "measure": "Breaks per day",
+    "claim": "1,200",
+    "measured": "1,448"
+  },
+  {
+    "measure": "Effort per break",
+    "claim": "22 min",
+    "measured": "24.1 min"
+  },
+  {
+    "measure": "Escalated",
+    "claim": "35%",
+    "measured": "31.8%"
+  },
+  {
+    "measure": "Open after T+2",
+    "claim": "6%",
+    "measured": "8.9%"
+  }
+]
