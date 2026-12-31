@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Node
+node_modules/
+frontend/dist/
+# Secrets and notebooks
+.env
+.env.*
+.ipynb_checkpoints/
+# Course material stays off GitHub
+docs/training/
+# System
+.DS_Store
+Thumbs.db
